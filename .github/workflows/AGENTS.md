@@ -56,7 +56,7 @@ No composite actions, no repo-level PR template (org-level `netresearch/.github`
 ```yaml
 jobs:
   ci:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/ci.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@main
     permissions:
       contents: read
     with:
