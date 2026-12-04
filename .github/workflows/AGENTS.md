@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-10-08 -->
 
 # AGENTS.md — workflows
@@ -91,7 +91,7 @@ Before adding an input, read the reusable's `workflow_call.inputs` in `netresear
 
 <!-- AGENTS-GENERATED:START help -->
 ## When stuck
-- The called reusables: https://github.com/netresearch/typo3-ci-workflows and https://github.com/netresearch/.github
+- The called reusables: https://github.com/lufox-digital/typo3-ci-workflows and https://github.com/lufox-digital/.github
 - GitHub Actions docs: https://docs.github.com/en/actions
 - Workflow syntax: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions
 - Check the comment blocks inside `checks.yml` — they encode hard-won merge-queue/ruleset facts

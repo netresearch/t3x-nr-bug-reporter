@@ -1,8 +1,8 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
-What users of `nr_bug_reporter` can and cannot expect in terms of security, and the argument for it: the data the extension collects, where that data goes, which credentials it uses, who can create a report, the threat model, trust boundaries, the design principles applied and how common weaknesses are countered. Every claim names the file that implements it. Components and data flow: [ARCHITECTURE.md](ARCHITECTURE.md). Vulnerability reporting: [SECURITY.md of the organisation](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+What users of `nr_bug_reporter` can and cannot expect in terms of security, and the argument for it: the data the extension collects, where that data goes, which credentials it uses, who can create a report, the threat model, trust boundaries, the design principles applied and how common weaknesses are countered. Every claim names the file that implements it. Components and data flow: [ARCHITECTURE.md](ARCHITECTURE.md). Vulnerability reporting: [SECURITY.md of the organisation](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 The document describes the code on `main`. It covers the proactive toolbar item, the error-page banner with `ReportingExceptionHandler` registered as `debugExceptionHandler`, and `ReportingProductionExceptionHandler` registered as `productionExceptionHandler`, as the README describes. Statements about dependencies refer to the versions a `composer install` resolved on 2026-09-30: TYPO3 14.3.7, PHPUnit 13.3.6.
 

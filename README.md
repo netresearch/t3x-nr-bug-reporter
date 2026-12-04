@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Bug Reporter for TYPO3
 
 A TYPO3 backend extension that turns an error into a **prefilled bug report on the originating
@@ -156,25 +156,25 @@ registration there is silently ignored. (The proactive toolbar is unaffected —
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles and their
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles and their
   responsibilities, how decisions are made and how disagreements are resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and excluded work for the
   next twelve months. It applies here because this repository has no `ROADMAP.md` of its own.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
   which vulnerability, licence and static-analysis findings must be fixed, by when, and how exceptions are
   recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management):
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management):
   where CI and release credentials are stored, who may use them, and when they are rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): the accounts with
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): the accounts with
   admin or write access to this repository.
 
 Checks that run on every pull request in this repository:
 
 - `.github/workflows/checks.yml`: Composer Audit (fails on any advisory for an installed package) and
   Opengrep SAST, both through `security.yml` of `netresearch/typo3-ci-workflows`
-  (which Opengrep findings block a pull request is set by the organisation's [static analysis rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast)); Dependency Review (fails on added dependencies with a vulnerability of
+  (which Opengrep findings block a pull request is set by the organisation's [static analysis rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast)); Dependency Review (fails on added dependencies with a vulnerability of
   severity high or higher); PHP licence check (`license-check.yml`, fails when a Composer dependency
   declares `SSPL`, `BSL` or `BUSL`, or an `SSPL-` or `BUSL-` identifier of any version, such as `SSPL-1.0` or `BUSL-1.1`; `BSL-1.0` passes); CodeQL for the workflow files and `Resources/Public/JavaScript/` (it has no PHP
   analyser); Betterleaks secret scanning; zizmor for the workflow files. The `fuzz` job is called but runs
@@ -200,7 +200,7 @@ No exception is recorded: `composer.json` has no `config.audit.ignore` entry.
 What data the extension collects, where it goes, which credentials it uses (none), who can create a
 report, and what users can and cannot expect in terms of security is in
 [docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md). Report vulnerabilities privately as described
-in the organisation's [SECURITY.md](https://github.com/netresearch/.github/blob/main/SECURITY.md), not
+in the organisation's [SECURITY.md](https://github.com/lufox-digital/.github/blob/main/SECURITY.md), not
 in a public issue. A change that adds or removes a security control updates that document.
 
 ## License

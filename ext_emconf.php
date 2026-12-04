@@ -2,7 +2,7 @@
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 /** @var string $_EXTKEY */
@@ -10,9 +10,9 @@ $EM_CONF[$_EXTKEY] = [
     'title' => 'Bug Reporter',
     'description' => 'Attribute an error to its originating Composer package and open a prefilled issue on that package\'s upstream GitHub tracker, from the error page or the backend toolbar.',
     'category' => 'be',
-    'author' => 'Netresearch',
+    'author' => 'Lufox',
     'author_email' => '',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_company' => 'Lufox Digital GmbH',
     'state' => 'beta',
     'version' => '0.1.2',
     'constraints' => [
