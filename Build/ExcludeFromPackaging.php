@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * Packaging exclude list for `tailor ter:publish`, selected via the
  * TYPO3_EXCLUDE_FROM_PACKAGING environment variable.
