@@ -41,7 +41,6 @@ return [
         // Agent instructions, including the scoped copies in Classes/ and
         // elsewhere.
         'AGENTS.md',
-        'CLAUDE.md',
         // Repository tooling with no runtime meaning in an installed extension.
         'renovate.json',
         'bestpractices.json',
